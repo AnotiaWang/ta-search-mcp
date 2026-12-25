@@ -1,0 +1,13 @@
+{
+  "mcp": {
+    "servers": {
+      "ta-search": {
+        "url": "https://so.ataw.top/api/open/v1/mcp",
+        "transport": "streamable-http",
+        "headers": {
+          "Authorization": "Bearer YOUR_API_KEY"
+        }
+      }
+    }
+  }
+}
