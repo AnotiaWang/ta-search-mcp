@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AnotiaWang/ta-search",
+  "title": "TA Search (TA 搜) Cloud Drive Search",
+  "description": "Read-only multi-cloud-drive search & file-tree preview MCP for Quark, Aliyun Drive, Baidu & more.",
+  "version": "1.0.0",
+  "websiteUrl": "https://so.ataw.top/developers/search",
+  "icons": [
+    {
+      "src": "https://so.ataw.top/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/AnotiaWang/ta-search-mcp",
+    "source": "github",
+    "id": "1511435543"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://so.ataw.top/api/open/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer API key from https://so.ataw.top/me/open-search (format: Bearer <API_KEY>)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
